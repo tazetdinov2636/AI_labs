@@ -1,0 +1,1 @@
+Вероятности Gaussian Naive Bayes и вероятности Logistic regression самоуверенны, но вот Logistic regression при высоких показателях имеет штраф за самоуверенность. Выходит что Logistic regressionпоказывает более адекватные вероятности и меньший log less
